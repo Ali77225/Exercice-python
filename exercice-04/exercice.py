@@ -18,3 +18,6 @@ print(ca_total)
 
 #3
 print(max(dictionnaire_ca_par_produits.values()))
+
+meilleur_produit = max(dictionnaire_ca_par_produits, key=dictionnaire_ca_par_produits.get)
+print(meilleur_produit)
